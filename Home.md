@@ -1,1 +1,1 @@
-Welcome to the doT wiki!
+[doT.js documentation](http://olado.github.com/doT)
