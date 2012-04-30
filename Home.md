@@ -1,1 +1,1 @@
-[doT.js documentation](http://olado.github.com/doT)
+[doT.js documentation and playground](http://olado.github.com/doT)
